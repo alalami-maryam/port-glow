@@ -3126,3 +3126,21 @@ body {
 #intro section:after {
     box-shadow: none !important;
 }
+
+/* FORCE NAV TO SHOW ON MOBILE */
+@media screen and (max-width: 768px) {
+  #nav {
+    display: block !important;
+  }
+
+  #nav ul {
+    display: flex !important;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+}
