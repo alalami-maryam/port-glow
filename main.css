@@ -3144,3 +3144,35 @@ body {
     margin: 10px 0;
   }
 }
+
+
+/* ===== FORCE NAV TO SHOW ON MOBILE (OVERRIDE TEMPLATE) ===== */
+@media screen and (max-width: 980px) {
+
+  /* Kill template mobile nav */
+  #navPanel,
+  #navButton {
+    display: none !important;
+  }
+
+  /* Force normal nav to show */
+  #nav {
+    display: block !important;
+    position: static !important;
+  }
+
+  #nav ul {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #nav ul li {
+    display: block !important;
+    margin: 12px 0;
+  }
+
+  #nav ul li a {
+    font-size: 1.1em;
+  }
+}
